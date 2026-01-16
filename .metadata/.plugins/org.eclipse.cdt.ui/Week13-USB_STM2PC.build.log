@@ -1,0 +1,10 @@
+21:40:24 **** Incremental Build of configuration Debug for project Week13-USB_STM2PC ****
+make -j24 all 
+arm-none-eabi-size  Week13-USB_STM2PC.elf 
+   text	   data	    bss	    dec	    hex	filename
+  36512	    460	   6804	  43776	   ab00	Week13-USB_STM2PC.elf
+Finished building: default.size.stdout
+ 
+
+21:40:24 Build Finished. 0 errors, 0 warnings. (took 261ms)
+

@@ -1,0 +1,10 @@
+21:02:02 **** Incremental Build of configuration Debug for project Week5-dac_strcase ****
+make -j24 all 
+arm-none-eabi-size  Week5-dac_strcase.elf 
+   text	   data	    bss	    dec	    hex	filename
+   9784	     16	   2576	  12376	   3058	Week5-dac_strcase.elf
+Finished building: default.size.stdout
+ 
+
+21:02:02 Build Finished. 0 errors, 0 warnings. (took 256ms)
+

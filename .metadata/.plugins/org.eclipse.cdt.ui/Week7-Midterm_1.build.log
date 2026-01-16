@@ -1,0 +1,10 @@
+00:06:57 **** Incremental Build of configuration Debug for project Week7-Midterm_1 ****
+make -j24 all 
+arm-none-eabi-size  Week7-Midterm_1.elf 
+   text	   data	    bss	    dec	    hex	filename
+   9212	     20	   2556	  11788	   2e0c	Week7-Midterm_1.elf
+Finished building: default.size.stdout
+ 
+
+00:06:57 Build Finished. 0 errors, 0 warnings. (took 215ms)
+

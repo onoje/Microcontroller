@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<item key="hasShownOverlayPopupBefore" value="true"/>
+	<item key="replaceBarOpen" value="false"/>
+	<list key="searchhistory">
+		<item value="osThreadId_t"/>
+		<item value="D"/>
+		<item value="MX_DAC_Init"/>
+		<item value="CONV"/>
+		<item value="adc"/>
+		<item value="pulse"/>
+		<item value="99"/>
+		<item value="TIM_AUTORELOAD_PRELOAD_DISABLE"/>
+		<item value="MX_TIM2_Init"/>
+		<item value="CDC_Transmit_FS"/>
+		<item value="HAL_UART_TxCpltCallback"/>
+		<item value="HAL_UART_Transmit()"/>
+		<item value="usart"/>
+		<item value="read_keypad"/>
+		<item value="HAL_Delay"/>
+	</list>
+</section>

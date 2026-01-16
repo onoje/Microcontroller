@@ -1,0 +1,10 @@
+23:35:14 **** Incremental Build of configuration Debug for project Week14-Counter_Example_with_FreeRTOS_3_to_1 ****
+make -j24 all 
+arm-none-eabi-size  Week14-Counter_Example_with_FreeRTOS_3_to_1.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21220	     96	   9576	  30892	   78ac	Week14-Counter_Example_with_FreeRTOS_3_to_1.elf
+Finished building: default.size.stdout
+ 
+
+23:35:14 Build Finished. 0 errors, 0 warnings. (took 767ms)
+

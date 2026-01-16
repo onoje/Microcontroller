@@ -1,0 +1,10 @@
+16:22:53 **** Incremental Build of configuration Debug for project Week-3Basic_Timer_TIM6 ****
+make -j24 all 
+arm-none-eabi-size  Week-3Basic_Timer_TIM6.elf 
+   text	   data	    bss	    dec	    hex	filename
+  10796	     12	   2636	  13444	   3484	Week-3Basic_Timer_TIM6.elf
+Finished building: default.size.stdout
+ 
+
+16:22:53 Build Finished. 0 errors, 0 warnings. (took 256ms)
+

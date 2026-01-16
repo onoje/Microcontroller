@@ -1,0 +1,10 @@
+23:35:24 **** Build of configuration Debug for project Week8-DMA_DAC ****
+make -j24 all 
+arm-none-eabi-size  Week8-DMA_DAC.elf 
+   text	   data	    bss	    dec	    hex	filename
+  13276	     12	   2716	  16004	   3e84	Week8-DMA_DAC.elf
+Finished building: default.size.stdout
+ 
+
+23:35:24 Build Finished. 0 errors, 0 warnings. (took 548ms)
+

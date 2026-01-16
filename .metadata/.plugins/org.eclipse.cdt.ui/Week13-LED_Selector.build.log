@@ -1,0 +1,10 @@
+23:22:37 **** Incremental Build of configuration Debug for project Week13-LED_Selector ****
+make -j24 all 
+arm-none-eabi-size  Week13-LED_Selector.elf 
+   text	   data	    bss	    dec	    hex	filename
+  34128	    380	   6436	  40944	   9ff0	Week13-LED_Selector.elf
+Finished building: default.size.stdout
+ 
+
+23:22:38 Build Finished. 0 errors, 0 warnings. (took 935ms)
+

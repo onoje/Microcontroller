@@ -1,0 +1,14 @@
+10:34:09 **** Incremental Build of configuration Debug for project Week15-Exercise1 ****
+make -j24 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F072xB -c -I../Core/Inc -I../Drivers/STM32F0xx_HAL_Driver/Inc -I../Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F0xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM0 -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Week15-Exercise1.elf" @"objects.list"   -mcpu=cortex-m0 -T"C:\Users\Onoje\Desktop\Microprocessors\Week15-Exercise1\STM32F072RBTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Week15-Exercise1.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Week15-Exercise1.elf
+ 
+arm-none-eabi-size  Week15-Exercise1.elf 
+arm-none-eabi-objdump -h -S Week15-Exercise1.elf  > "Week15-Exercise1.list"
+   text	   data	    bss	    dec	    hex	filename
+  28532	     96	   9808	  38436	   9624	Week15-Exercise1.elf
+Finished building: default.size.stdout
+ 
+Finished building: Week15-Exercise1.list
+ 

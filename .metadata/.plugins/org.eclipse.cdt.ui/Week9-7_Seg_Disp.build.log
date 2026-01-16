@@ -1,0 +1,10 @@
+23:35:24 **** Incremental Build of configuration Debug for project Week9-7_Seg_Disp ****
+make -j24 all 
+arm-none-eabi-size  Week9-7_Seg_Disp.elf 
+   text	   data	    bss	    dec	    hex	filename
+   9260	     12	   2556	  11828	   2e34	Week9-7_Seg_Disp.elf
+Finished building: default.size.stdout
+ 
+
+23:35:25 Build Finished. 0 errors, 0 warnings. (took 148ms)
+
