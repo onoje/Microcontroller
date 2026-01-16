@@ -1,3 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<session version="1.0">&#x0A;<refactoring comment="Rename resource &apos;Week12-UART_Pool&apos; to &apos;Week12-UART_TX_Pool&apos;" description="Rename resource &apos;Week12-UART_Pool&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/Week12-UART_Pool" name="Week12-UART_TX_Pool" stamp="1765367042325" updateReferences="true"/>&#x0A;<refactoring comment="Rename resource &apos;Week12-UART_TX_Pool&apos; to &apos;Week12-UART_Pool&apos;" description="Rename resource &apos;Week12-UART_TX_Pool&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/Week12-UART_TX_Pool" name="Week12-UART_Pool" stamp="1765367102967" updateReferences="true"/>
-</session>
