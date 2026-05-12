@@ -1,0 +1,7 @@
+../Core/Src/main.c:70:6:read_keypad	96	static
+../Core/Src/main.c:109:5:main	80	static
+../Core/Src/main.c:222:6:SystemClock_Config	80	static
+../Core/Src/main.c:264:13:MX_ADC1_Init	24	static
+../Core/Src/main.c:316:13:MX_I2C1_Init	8	static
+../Core/Src/main.c:350:13:MX_GPIO_Init	64	static
+../Core/Src/main.c:454:6:Error_Handler	4	static,ignoring_inline_asm
